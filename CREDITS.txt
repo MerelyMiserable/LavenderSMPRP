@@ -28,7 +28,7 @@ SOFTWARE.
 
 ======================================================================
 Farmer's Delight  -  https://github.com/vectorwing/FarmersDelight
-Textures: fd_hamburger, fd_steak_and_potatoes, fd_noodle_soup, fd_dumplings, fd_salmon_roll, fd_glow_berry_custard, fd_hot_cocoa, fd_shepherds_pie, fd_bacon_and_eggs, fd_roast_chicken, fd_stuffed_potato, fd_pasta_with_meatballs, fd_kelp_roll_slice, fd_fruit_salad, fd_honey_cookie, fd_melon_popsicle, fd_chocolate_pie_slice, fd_apple_cider
+Textures: fd_hamburger, fd_steak_and_potatoes, fd_noodle_soup, fd_dumplings, fd_salmon_roll, fd_glow_berry_custard, fd_hot_cocoa, fd_shepherds_pie, fd_bacon_and_eggs, fd_roast_chicken, fd_stuffed_potato, fd_pasta_with_meatballs, fd_kelp_roll_slice, fd_fruit_salad, fd_honey_cookie, fd_melon_popsicle, fd_chocolate_pie_slice, fd_apple_cider, fd_bacon_sandwich, fd_chicken_sandwich, fd_egg_sandwich, fd_mutton_wrap, fd_barbecue_stick, fd_fried_rice, fd_ratatouille, fd_grilled_salmon, fd_honey_glazed_ham, fd_squid_ink_pasta, fd_stuffed_pumpkin, fd_chicken_soup, fd_onion_soup, fd_pumpkin_soup, fd_fish_stew, fd_mixed_salad, fd_apple_pie, fd_apple_pie_slice, fd_sweet_berry_cheesecake_slice, fd_melon_juice
 
 MIT License
 
@@ -80,7 +80,7 @@ SOFTWARE.
 
 ======================================================================
 Ube's Delight  -  https://github.com/ChefMooon/ubes-delight
-Textures: fd_ube_cake_slice, fd_lumpia, fd_ensaymada, fd_cookie_ube, fd_leche_flan, fd_halo_halo, fd_milk_tea_ube
+Textures: fd_ube_cake_slice, fd_lumpia, fd_ensaymada, fd_cookie_ube, fd_leche_flan, fd_halo_halo, fd_milk_tea_ube, fd_cookie_ginger
 
 MIT License
 
@@ -106,7 +106,7 @@ SOFTWARE.
 
 ======================================================================
 Collector's Reap  -  https://github.com/brnbrd/CollectorsReap
-Textures: fd_pomegranate_cake_slice, fd_strawberry_jam_bun, fd_strawberry_cannoli, fd_pink_dragon_fruit_cake_slice, fd_lime_cake_slice, fd_pomegranate_ice_cream, fd_sunny_ice_cream, fd_lime_pie_slice, fd_pink_limeade, fd_pomegranate_milkshake
+Textures: fd_pomegranate_cake_slice, fd_strawberry_jam_bun, fd_strawberry_cannoli, fd_pink_dragon_fruit_cake_slice, fd_lime_cake_slice, fd_pomegranate_ice_cream, fd_sunny_ice_cream, fd_lime_pie_slice, fd_pink_limeade, fd_pomegranate_milkshake, fd_clam_chowder, fd_carbonara_pasta, fd_crab_lasagna, fd_panettone, fd_lime_popsicle, fd_tropical_shaved_ice, fd_lime_green_tea, fd_limeade, fd_berry_limeade, fd_lime_milkshake, fd_pink_dragon_fruit_milkshake
 
 MIT License
 
@@ -132,7 +132,7 @@ SOFTWARE.
 
 ======================================================================
 Delightful  -  https://github.com/brdle/Delightful
-Textures: fd_smore, fd_lavender_tea, fd_cheeseburger, fd_rock_candy, fd_baklava_slice, fd_chorus_muffin, fd_matcha_ice_cream, fd_blueberry_pie_slice, fd_azalea_tea, fd_matcha_latte
+Textures: fd_smore, fd_lavender_tea, fd_cheeseburger, fd_rock_candy, fd_baklava_slice, fd_chorus_muffin, fd_matcha_ice_cream, fd_blueberry_pie_slice, fd_azalea_tea, fd_matcha_latte, fd_nut_butter_and_jam_sandwich, fd_coconut_curry, fd_cooked_marshmallow_stick
 
 MIT License
 
@@ -155,3 +155,234 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+======================================================================
+More Delight  -  https://github.com/axperty/moredelight
+Textures: fd_omelette, fd_mashed_potatoes, fd_loaded_hamburger, fd_toast_with_egg, fd_toast_with_sweet_berries, fd_chocolate_popsicle
+
+MIT License
+
+Copyright (c) 2024 Axperty
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+MIT License
+
+Copyright (c) 2020 vectorwing
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+======================================================================
+Corn Delight  -  https://github.com/0999312/Corn-Delight
+Textures: fd_taco, fd_corn_dog, fd_nachos_bowl, fd_grilled_corn, fd_cornbread, fd_popcorn, fd_caramel_popcorn
+
+MIT License
+
+Copyright (c) 2022 Zheng Syameimaru
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+======================================================================
+Pizza Delight  -  https://github.com/AidanTilanus/Pizza-Delight-1.20.1
+Textures: fd_pizza, fd_pizza_slice, fd_hotdog, fd_cheese_bread
+
+MIT License
+
+Copyright (c) 2026 Aidan Tilanus
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+======================================================================
+Trail & Tales Delight  -  https://github.com/Vzling/Trail-And-Tales-Delight
+Textures: fd_cheese_wheel, fd_cheese_slice, fd_cherry_cake, fd_cherry_cake_slice, fd_glow_berry_ice_cream, fd_cherry_petal_tea, fd_torchflower_tea
+
+MIT License
+
+Copyright (c) 2025 Vzling
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+======================================================================
+Sushi Go Crafting  -  https://github.com/Buuz135/SushiGoCrafting
+Textures: fd_onigiri, fd_salmon_nigiri, fd_salmon_maki
+
+MIT License
+
+Copyright (c) 2018 
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+======================================================================
+Rustic Delight  -  https://github.com/PhantomWing/RusticDelight
+Textures: fd_fried_chicken, fd_fried_mushrooms, fd_spring_rolls, fd_cherry_blossom_cookie, fd_pancakes, fd_honey_pancakes, fd_chocolate_pancakes, fd_fruit_beignet, fd_coffee, fd_iced_coffee, fd_milk_coffee, fd_chocolate_coffee, fd_pumpkin_coffee
+
+MIT License
+
+Copyright (c) 2025 PhantomWing
+
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+======================================================================
+Muffin's Thai Delight  -  https://github.com/FireMuffin303/Muffins-ThaiDelight
+Textures: fd_pineapple_fried_rice, fd_mango_sticky_rice, fd_coconut_pie_slice, fd_butterfly_pea_tea
+
+The MIT License (MIT)
+
+Copyright (c) 2024 FireMuffin303
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+======================================================================
+Cosmopolitan  -  https://github.com/Gumillea/Cosmopolitan
+Textures: fd_potato_wedges, fd_toffee_apple, fd_yule_log, fd_trifle, fd_jelly_roll_slice, fd_root_beer
+
+The MIT License (MIT)
+
+Copyright (c) 2024 
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
